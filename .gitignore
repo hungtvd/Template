@@ -1,0 +1,49 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.ide
+
+# Build folders
+**/bin/
+**/obj/
+bin/
+obj/
+**/Debug/
+**/Release/
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Runtime
+*.pid
+*.seed
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime/IDE specific
+_ReSharper*/
+*.DotSettings.user
+
+# EF Migrations local history
+*.LocalDB
+
+# Containers
+docker-compose.override.yml
+
+# Publish
+publish/
+
+# Documentation
+*.generated.md
