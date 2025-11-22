@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "hungtvd",
+  "classifications": [ "Web", "API" ],
+  "identity": "hungtvd.template.solution",
+  "name": "Template API Solution",
+  "shortName": "template-solution",
+  "sourceName": "Template",
+  "preferNameDirectory": true,
+  "symbols": {
+    "rootNamespace": {
+      "type": "parameter",
+      "datatype": "string",
+      "defaultValue": "Template",
+      "replaces": "Template",
+      "description": "Root namespace to use for generated code"
+    }
+  },
+  "tags": {
+    "language": "C#",
+    "type": "solution"
+  }
+}
